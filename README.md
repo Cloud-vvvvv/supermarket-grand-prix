@@ -118,3 +118,7 @@ tonemapping) — not photoreal models; weak-GPU frame rate unverified
 (dynamic resolution mitigates). Online not yet verified across real
 NATs. Screenshots are staged real renders (`?shot=1..4`).
 `?selftest=1` runs in-browser checks. Tests: `node test.mjs` — 1,793 checks.
+
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Cloud-vvvvv/supermarket-grand-prix/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Cloud-vvvvv/supermarket-grand-prix/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
